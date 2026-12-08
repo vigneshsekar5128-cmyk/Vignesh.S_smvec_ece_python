@@ -1,0 +1,7 @@
+mark = int(input("Enter your marks:  "))
+pass_mark = int(input("Enter the pass mark:  "))
+print("PASSED:"  ,mark >= pass_mark)
+print("DISTINCTION:  ",mark >= 75)
+print("FAILED:" ,mark < pass_mark)
+print("Exactly 75:  ",mark == 75)
+print("Not 100:  ",mark != 100)

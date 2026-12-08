@@ -1,0 +1,5 @@
+a = int(input("Enter the first value:  "))
+b = int(input("Enter the second value:  "))
+print((b,a) [a>b])
+c = int(input("Enter the number:  "))
+print(("Not divisible by 5", "divisible by 5") [c%5 == 0])
